@@ -106,9 +106,11 @@
 4. Поместить собранный `obf.jar` (из `release/obf.jar` или `out/artifacts/...`) в папку `heroes/jars` распакованной игры, удалив оттуда старый `obf.jar`.
 5. Запустить игру из папки `heroes`:
 
-```powershell
-java -jar "Heroes Battle-1.0.0.jar"
-```
+5. Запустить игру из папки `heroes`:
+
+   ```powershell
+   java -jar "Heroes Battle-1.0.0.jar"
+   ```
 
 Требуется Java 20+ (проверено на Java 21).
 
