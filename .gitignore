@@ -1,29 +1,23 @@
-### IntelliJ IDEA ###
+# IntelliJ IDEA
+.idea/
+*.iml
+/shelf/
+/workspace.xml
+
+# Сборка
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+build/
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+# Прочее
+/httpRequests/
+/queries/
+/dataSources/
+/dataSources.local.xml
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
-.vscode/
-
-### Mac OS ###
-.DS_Store
+# НЕ игнорируем нужные JAR и исходники
+!src/
+!libs/
+!libs/*.jar
+!release/
+!release/*.jar
+!README.md
