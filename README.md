@@ -104,7 +104,6 @@
 2. Выполнить `Build → Rebuild Project`.
 3. Собрать артефакт `Build → Build Artifacts → Rebuild`.
 4. Поместить собранный `obf.jar` (из `release/obf.jar` или `out/artifacts/...`) в папку `heroes/jars` распакованной игры, удалив оттуда старый `obf.jar`.
-5. Запустить игру из папки `heroes`:
 
 5. Запустить игру из папки `heroes`:
 
